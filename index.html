@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Valentine 💌</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PAGE 1: ENVELOPE -->
+<div class="page active" id="envelopePage">
+  <p class="countdown">1 day until Valentine's Day 💝</p>
+
+  <h2>You have a Valentine 💌</h2>
+  <p class="from">From Simrika Shahi</p>
+
+  <div class="envelope" onclick="openEnvelope()">
+    <div class="heart">❤️</div>
+    <div class="label">
+      A Valentine for <b>Adwin Maharjan</b><br>
+      <span>Tap to open</span>
+    </div>
+  </div>
+
+  <p class="tap">Tap the envelope to open</p>
+</div>
+
+<!-- PAGE 2: QUESTION -->
+<div class="page" id="questionPage">
+  <h1>
+    Will you be my Valentine,<br>
+    Adwin Maharjan? 💘
+  </h1>
+
+  <p class="from">From: <b>Simrika Shahi</b> ✨</p>
+
+  <div class="buttons">
+    <button id="yesBtn">YES ✨</button>
+    <button id="noBtn">No 🙈</button>
+  </div>
+</div>
+
+<!-- PAGE 3: RESULT -->
+<div class="page" id="resultPage">
+  <div class="confetti"></div>
+
+  <!-- PHOTO -->
+  <img src="photo.jpg" class="photo" alt="Couple Photo">
+
+  <h1>Adwin Maharjan said YES! 💖</h1>
+  <p>It's official now ✨</p>
+
+  <div class="card">
+    <p>FROM SIMRIKA SHAHI</p>
+    <h3>"Loving you from afar isn't easy, but it's worth it because every mile leads me back to you. ❤️"</h3>
+    <p class="names">Simrika Shahi ❤️ Adwin Maharjan</p>
+    <p class="date">February 14, 2026</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
